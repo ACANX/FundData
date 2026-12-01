@@ -1,5 +1,23 @@
 [
     {
+        "date": 20261130,
+        "nav": "7.3825",
+        "cnav": "7.6525",
+        "rate_change": "1.27",
+        "status_subscription": "暂停申购",
+        "status_redemption": "开放赎回",
+        "dividend_distribution": ""
+    },
+    {
+        "date": 20261127,
+        "nav": "7.2900",
+        "cnav": "7.5600",
+        "rate_change": "2.57",
+        "status_subscription": "暂停申购",
+        "status_redemption": "开放赎回",
+        "dividend_distribution": ""
+    },
+    {
         "date": 20261126,
         "nav": "7.1072",
         "cnav": "7.3772",
