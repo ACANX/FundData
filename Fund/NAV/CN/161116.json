@@ -1,5 +1,14 @@
 [
     {
+        "date": 20261207,
+        "nav": "1.3850",
+        "cnav": "1.3850",
+        "rate_change": "-0.07",
+        "status_subscription": "暂停申购",
+        "status_redemption": "开放赎回",
+        "dividend_distribution": ""
+    },
+    {
         "date": 20261204,
         "nav": "1.3860",
         "cnav": "1.3860",
