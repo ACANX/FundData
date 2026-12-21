@@ -1,6 +1,6 @@
 {
   "code": "006479",
-  "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+  "name": "广发纳指100ETF联接人民币(QDII)C",
   "fund_name": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)",
   "fund_type": "指数型-海外股票",
   "issue_date": 20120709,
@@ -19,9 +19,9 @@
       "link": "https://fund.eastmoney.com/manager/30283311.html"
     }
   ],
-  "nav": 7.0522,
-  "nav_date": "12-11",
-  "nav_change_rate": 1.32,
+  "nav": 7.3431,
+  "nav_date": "12-17",
+  "nav_change_rate": 4.42,
   "dividend_per_share": 0.0,
   "dividend_times": 0,
   "management_fee_rate": "0.80",
